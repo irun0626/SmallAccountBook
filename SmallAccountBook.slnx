@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SmallAccountBook/SmallAccountBook.csproj" Id="7f9d9df7-b788-4d23-aa17-6751e7967c77">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

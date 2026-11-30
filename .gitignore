@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 编译输出
+bin/
+obj/
+
+# NuGet包
+packages/
+*.nupkg
+
+# SQLite数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# 日志、临时文件
+*.log
+*.tmp
